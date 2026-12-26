@@ -52,3 +52,22 @@ button:hover { background: #e2e8f0; }
 
 /* Completed tasks */
 .completed .task-title { text-decoration: line-through; color: #94a3b8; }
+
+/* Tablet */
+@media (max-width: 768px) {
+  .task-form { flex-wrap: wrap; }
+  .field:first-child { flex-basis: 100%; }
+  .field { flex: 1; }
+  .btn-add { flex: 1; }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  header h1 { font-size: 1.5rem; }
+  section { padding: 16px; }
+  .task-form { flex-direction: column; align-items: stretch; }
+  .field, .field:first-child, .btn-add { flex: none; }
+  .filters button { flex: 1; }
+  .task { flex-wrap: wrap; }
+  .actions { width: 100%; padding-left: 30px; }
+}
